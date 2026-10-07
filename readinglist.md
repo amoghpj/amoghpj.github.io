@@ -2,15 +2,16 @@
 layout: default
 title: Reading list
 ---
-Last updated on `4th September 2026`
+Last updated on `7th October 2026`
 
 # Currently reading
-- 
-- Crisis of the European Mind - Paul Hazard
+- Will and Attention - Meghan O'Gieblyn
+- The Nay Science - Joydeep Bagchee and Vishwa Adluri
 
 # On my shelf 
 
 (Things that I want to ~start~ finish reading soon!)
+
 
 - Veer Savarkar - A contested legacy - Vikram Sampath
 - The materiality of the past - History and representation in Sikh tradition - Anne Murphy
@@ -22,12 +23,12 @@ Last updated on `4th September 2026`
 - Trans: When Ideology meets Reality - Helen Joyce
 - Orientalism - Edward Said
 
-
 # Books
 
 **Non fiction**
 - 2026
-  - [Philology and Criticism: A Guide to Mahbhrata Textual Criticism](https://zenodo.org/records/6409337) - Vishwa Adluri and Joydeep Bagchee
+  - [The crisis of the European mind, 1680-1715](https://archive.org/details/crisisofeuropean0000haza) - Paul Hazard
+  - [Philology and Criticism: A Guide to Mahabharata Textual Criticism](https://zenodo.org/records/6409337) - Vishwa Adluri and Joydeep Bagchee
   - [The political philosophy of Zhang Taiyan](https://brill.com/display/title/20038?language=en&srsltid=AfmBOoppB9q15vEihjgN186Zt9BUv6Bi7UX5CCh-64y_rWIkPNQ1IaZy) - *Viren Murthy*
   - [Religious Conversion - Indian Disputes and Their European Origins](https://www.taylorfrancis.com/books/mono/10.4324/9781003281269/religious-conversion-sarah-claerhout-jakob-de-roover) - *Jakob de Roover and Sarah Claerhout*
 
