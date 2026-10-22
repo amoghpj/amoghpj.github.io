@@ -2,10 +2,10 @@
 layout: default
 title: Reading list
 ---
-Last updated on `7th October 2026`
+Last updated on `22nd October 2026`
 
 # Currently reading
-- Will and Attention - Meghan O'Gieblyn
+- 
 - The Nay Science - Joydeep Bagchee and Vishwa Adluri
 
 # On my shelf 
@@ -27,6 +27,7 @@ Last updated on `7th October 2026`
 
 **Non fiction**
 - 2026
+  - [Will and Attention](https://www.penguinrandomhouse.com/books/778492/will-and-attention-by-meghan-ogieblyn/) - Meghan O'Gieblyn
   - [The crisis of the European mind, 1680-1715](https://archive.org/details/crisisofeuropean0000haza) - Paul Hazard
   - [Philology and Criticism: A Guide to Mahabharata Textual Criticism](https://zenodo.org/records/6409337) - Vishwa Adluri and Joydeep Bagchee
   - [The political philosophy of Zhang Taiyan](https://brill.com/display/title/20038?language=en&srsltid=AfmBOoppB9q15vEihjgN186Zt9BUv6Bi7UX5CCh-64y_rWIkPNQ1IaZy) - *Viren Murthy*
