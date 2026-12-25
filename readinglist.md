@@ -2,17 +2,19 @@
 layout: default
 title: Reading list
 ---
-Last updated on `22nd October 2026`
+Last updated on `25th December 2026`
 
 # Currently reading
-- 
+
 - The Nay Science - Joydeep Bagchee and Vishwa Adluri
+
 
 # On my shelf 
 
 (Things that I want to ~start~ finish reading soon!)
 
-
+- The inner conflict of tradition - J.C. Heesterman
+- Introduction to Indian Philosophy - Jonardon Ganeri
 - Veer Savarkar - A contested legacy - Vikram Sampath
 - The materiality of the past - History and representation in Sikh tradition - Anne Murphy
 - The new scientific spirit - Gaston Bachelard
@@ -27,6 +29,7 @@ Last updated on `22nd October 2026`
 
 **Non fiction**
 - 2026
+  - [Against Method](https://www.amazon.com/dp/1844674428?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) - Paul Feyeraband
   - [Will and Attention](https://www.penguinrandomhouse.com/books/778492/will-and-attention-by-meghan-ogieblyn/) - Meghan O'Gieblyn
   - [The crisis of the European mind, 1680-1715](https://archive.org/details/crisisofeuropean0000haza) - Paul Hazard
   - [Philology and Criticism: A Guide to Mahabharata Textual Criticism](https://zenodo.org/records/6409337) - Vishwa Adluri and Joydeep Bagchee
