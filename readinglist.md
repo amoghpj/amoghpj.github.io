@@ -29,6 +29,9 @@ Last updated on `25th December 2026`
 
 **Non fiction**
 - 2026
+  - The Odyssey - The Fitzgerald translation
+  - Assyria - The rise and fall of the world's first empire - Eckart Frahm
+  - The Great Influenza - John M. Barry
   - [Against Method](https://www.amazon.com/dp/1844674428?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) - Paul Feyeraband
   - [Will and Attention](https://www.penguinrandomhouse.com/books/778492/will-and-attention-by-meghan-ogieblyn/) - Meghan O'Gieblyn
   - [The crisis of the European mind, 1680-1715](https://archive.org/details/crisisofeuropean0000haza) - Paul Hazard
