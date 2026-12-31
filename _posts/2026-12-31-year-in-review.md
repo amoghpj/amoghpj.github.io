@@ -19,7 +19,7 @@ I ran my race in November with a 1:48 time, 10 minutes faster than my practice r
 
 I ended up running a 108 times this year, averaging 2 runs a week. I'd love to get up to 3 runs a week next year!
 
-![Running with a goal helped](/assets/images/2026-running.jpg)
+![Running with a goal helped](/assets/images/2026-running.png)
 
 
 ## Our paper came out!
