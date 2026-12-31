@@ -11,7 +11,7 @@ I got back to updating my site this year. I started off with two loose resolutio
 
 ## Training to run the BAA
 
-![I ran the BAA half with the SysBio crowd!](/assets/c_half_marathon.jpg)
+![I ran the BAA half with the SysBio crowd!](/assets/images/c_half_marathon.jpg)
 
 Taking running seriously was new - it definitely took a significant chunk of time away from reading (or rotting), but I think burning away a lot of muscle energy has been good mentally for me. It has also forced me to focus on my diet, and a major change is I am now conscious of my protein intake. 
 
@@ -19,7 +19,7 @@ I ran my race in November with a 1:48 time, 10 minutes faster than my practice r
 
 I ended up running a 108 times this year, averaging 2 runs a week. I'd love to get up to 3 runs a week next year!
 
-![Running with a goal helped](/assets/2026-running.jpg)
+![Running with a goal helped](/assets/images/2026-running.jpg)
 
 
 ## Our paper came out!
@@ -47,4 +47,4 @@ For work, I am increasingly offloading data ingestion pipelines to LLMs. I am th
 - We went to the Newport Jazz festival over the summer. Highly recommend!
 - It's been a great cooking year. Running has forced me to eat well-balanced meals rather than carbmaxx. 
 
-![Experienced a real Boston winter this year](/assets/2026snowy.jpg)
+![Experienced a real Boston winter this year](/assets/images/2026snowy.jpg)
